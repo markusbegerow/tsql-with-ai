@@ -1,3 +1,7 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2025-2026 Markus Begerow
+-- Website: https://www.markus-begerow.de/
+-- License: https://github.com/markusbegerow/tsql-with-ai/blob/main/LICENSE
 -- =============================================
 -- Stored Procedure: sp_TSQL_Query_with_AI
 -- Description: Executes dynamic T-SQL, sends results to AI API, and returns AI analysis

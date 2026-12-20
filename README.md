@@ -517,6 +517,14 @@ Contributions are welcome! Please:
 | **Azure OpenAI** | `https://YOUR-RESOURCE.openai.azure.com/openai/deployments/YOUR-DEPLOYMENT/chat/completions?api-version=2024-02-15-preview` | Requires Azure subscription |
 | **Custom** | Any OpenAI-compatible endpoint | Configure as needed |
 
+## License
+
+This project is licensed under the MIT License.
+
+Copyright © 2025-2026 Markus Begerow.
+
+See the [LICENSE](LICENSE) file for details.
+
 ## 🙋‍♂️ Get Involved
 
 If you encounter any issues or have questions:
